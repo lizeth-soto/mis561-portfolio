@@ -2,17 +2,6 @@
 Data Visualization Course Portfolio.
 This will include all completed assignments in Excel, Tableau, PowerBI through DataCamp, Adobe Express, and various AI tools.
 
-**Month 22, 2026· Brand Standard Application in Tableau**
-Rebranded a public IMDb movie dashboard, then built a brief for Priya Natarajan, Editorial Director for IMDb Originals: Should IMDb Originals fund a recurring video series on non-English-language movies, and which language should lead it?
-
-Tableau workbook
-https://public.tableau.com/app/profile/lizeth.soto6104/viz/DataPlusMovies2000-2023_17953302125300/DataMoviesIMDBDashboard
-
-One thing I’d change: show the number of movies behind each percentage (e.g., 1,632 Hindi movies in 2012–2022) so the reader can see the rates rest on large groups
-AI use: 
-Claude (Anthropic, Claude Opus 5.5), November 2026, helped plan the analysis, troubleshoot Tableau steps, check text and design against the IMDb brand rules, and create the info and navigation button images. All figures were calculated in Tableau and verified by me.
-
-
 **November 16, 2026 · Product Pitch with Generative AI in Adobe Express**
 Pitch to Marcus Reyes, VP of Sales at Southwest Office Solutions: approve Phase 1, moving 160 Inside Sales accounts under $3,000 to Self-Serve over four months.
 
@@ -30,6 +19,15 @@ AI use: Claude (Anthropic, Claude Opus 5.5), Nov 15–16, 2026: deck layout sugg
 
 Training completed: 11/15/2026
 
+**November 22, 2026· Brand Standard Application in Tableau**
+Rebranded a public IMDb movie dashboard, then built a brief for Priya Natarajan, Editorial Director for IMDb Originals: Should IMDb Originals fund a recurring video series on non-English-language movies, and which language should lead it?
+
+Tableau workbook
+https://public.tableau.com/app/profile/lizeth.soto6104/viz/DataPlusMovies2000-2023_17953302125300/DataMoviesIMDBDashboard
+
+One thing I’d change: show the number of movies behind each percentage (e.g., 1,632 Hindi movies in 2012–2022) so the reader can see the rates rest on large groups
+AI use: 
+Claude (Anthropic, Claude Opus 5.5), November 2026, helped plan the analysis, troubleshoot Tableau steps, check text and design against the IMDb brand rules, and create the info and navigation button images. All figures were calculated in Tableau and verified by me.
 
 **1-NOV-2026 | Data Storytelling with Adobe Express**
 Work sample for Marcus Reyes, VP of Sales at Southwest Office Solutions: "Cap discounts by service tier to lift net contribution to an estimated $115,258 | Applied to 2022–2025 orders, caps would have lifted net contribution nearly 5×, to an estimated $115,258"
@@ -54,6 +52,15 @@ This assignment was challenging as the analysis required to consider several fac
 https://public.tableau.com/views/AccountAnalysis_Soto_Lizeth/AppliedChart?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 If I did this assignment again, I would define the data elements with a quantifiable effect on the account policies from the start (discount over gross margin): I lost time trying to find out if cost to serve had correlation with gross margin.
 
+**Card Portfolio Review – Contactless Readiness** | Which cards belong to the early replacement batch this quarter? (how many, what will it cost, evidence supporting the choice)
+https://public.tableau.com/views/CardPortfolio/ExploratoryDash?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+If I were to redo this assignment, I would suggest alternatives according to budget ranges.
+
+**Card Growth Analysis – Wildcat Rewards Offer (Advancing in Excel & Tableau – Pt. 4):** 
+Which group of Bear Down Bank customers should receive the Wildcat Rewards pilot mailing, and how many qualify under Credit Risk's guardrails at the approved 670 FICO cutoff? 
+View the Tableau workbook ~ https://public.tableau.com/shared/83JKKRKG3?:display_count=n&:origin=viz_share_link
+If I were to redo this assignment, I’d ask Compliance early whether a generation-based pilot is allowed because Millennials kept the largest eligible pool at higher cutoffs (80 at 700, 49 at 720), but I ruled them out over fair-lending concerns about targeting by age.
+
 **PowerBI - DataCamp Training Certificate** | Introduction to Power BI | Completed on September 27, 2026:
 https://public.tableau.com/views/PowerBITrainingCertifications_17905753997990/PowerBI-DataCampTrainingCertificate?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 Before loading the order data into Tableau in Flex Assignments 3 and 4, I cleaned it by hand in Excel: I used Text to Columns to split a field that held two values in the same cell, filled the blank cells in the Product field with "Unknown," and deleted the rows missing a matching Order ID so they would not distort the totals. Power BI's Power Query editor handles the same cleanup (Split Column, Replace Values, Filter Rows), but it automatically records each action as an "Applied Step" that I can review, reorder, or undo at any point. In Excel, those edits overwrote the original data, so if I made a mistake, I had to start over and repeat every step from memory. Next time, I would choose Power Query for this task because the cleaning becomes a documented, repeatable process that can be reapplied on new data with a single refresh, and anyone reviewing my work can see exactly what I changed.
@@ -77,11 +84,4 @@ I would divide the tools this way: Excel for quick, one-time exploration; Tablea
 My gap is experience with live company data, since my Flex projects used static exports and I have never managed scheduled refreshes or data that changes after publishing. To close it, I would first learn the team’s source systems and data dictionary, then shadow a teammate through a scheduled refresh, and rebuild one existing team report in a test workspace before sharing anything with managers.
 I would welcome the chance to walk you through either rebuild.
 
-**Card Portfolio Review – Contactless Readiness** | Which cards belong to the early replacement batch this quarter? (how many, what will it cost, evidence supporting the choice)
-https://public.tableau.com/views/CardPortfolio/ExploratoryDash?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
-If I were to redo this assignment, I would suggest alternatives according to budget ranges.
 
-**Card Growth Analysis – Wildcat Rewards Offer (Advancing in Excel & Tableau – Pt. 4):** 
-Which group of Bear Down Bank customers should receive the Wildcat Rewards pilot mailing, and how many qualify under Credit Risk's guardrails at the approved 670 FICO cutoff? 
-View the Tableau workbook ~ https://public.tableau.com/shared/83JKKRKG3?:display_count=n&:origin=viz_share_link
-If I were to redo this assignment, I’d ask Compliance early whether a generation-based pilot is allowed because Millennials kept the largest eligible pool at higher cutoffs (80 at 700, 49 at 720), but I ruled them out over fair-lending concerns about targeting by age.

@@ -3,21 +3,38 @@ Data Visualization Course Portfolio.
 This will include all completed assignments in Excel, Tableau, PowerBI through DataCamp, Adobe Express, and various AI tools.
 
 **FEATURED WORK**
+
+**Initial E-Commerce Profitability Analysis:** Develop a basic profitability set of dashboards and explain your design. Link to published Tableau workbook:
+https://public.tableau.com/views/FlexAssignment3_lizethsoto/ExplanatoryDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+This assignment was challenging as the analysis required to consider several factors affecting the profitability of the selected product subcategory.
+
+**Account Profitability and Service Tiers Analysis:** Develop a chart to visualize effect of discount over gross margin, per account tier, in order to make decisions on account policies. Link to published Tableau workbook:
+https://public.tableau.com/views/AccountAnalysis_Soto_Lizeth/AppliedChart?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+If I did this assignment again, I would define the data elements with a quantifiable effect on the account policies from the start (discount over gross margin): I lost time trying to find out if cost to serve had correlation with gross margin.
+
+**Card Portfolio Review – Contactless Readiness** | Which cards belong to the early replacement batch this quarter? (how many, what will it cost, evidence supporting the choice)
+https://public.tableau.com/views/CardPortfolio/ExploratoryDash?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+If I were to redo this assignment, I would suggest alternatives according to budget ranges.
+
+**Card Growth Analysis – Wildcat Rewards Offer (Advancing in Excel & Tableau – Pt. 4):** 
+Which group of Bear Down Bank customers should receive the Wildcat Rewards pilot mailing, and how many qualify under Credit Risk's guardrails at the approved 670 FICO cutoff? 
+View the Tableau workbook ~ https://public.tableau.com/shared/83JKKRKG3?:display_count=n&:origin=viz_share_link
+If I were to redo this assignment, I’d ask Compliance early whether a generation-based pilot is allowed because Millennials kept the largest eligible pool at higher cutoffs (80 at 700, 49 at 720), but I ruled them out over fair-lending concerns about targeting by age.
+
+
+**MORE WORK**
 **November 16, 2026 · Product Pitch with Generative AI in Adobe Express**
 Pitch to Marcus Reyes, VP of Sales at Southwest Office Solutions: approve Phase 1, moving 160 Inside Sales accounts under $3,000 to Self-Serve over four months.
 
 PITCH DECK
-
 Adobe Express
 https://new.express.adobe.com/id/urn:aaid:sc:VA6C2:009a149c-82d5-5b43-af25-1a5c824baa50?accept=true&invite=true&promoid=Z2G1FQKR&mv=other
-
 (PDF) 
 https://github.com/lizeth-soto/mis561-portfolio/blob/main/Adobe/soto-product-pitch.pdf
 
 Toughest objection: “What if the customers we move stop buying?” - I added extra slide 6 to answer it: even if 30% of the 264 moved accounts leave, net contribution still rises by $70,187 over 2022–2025, and Phase 1 starts with 160 accounts, with Phase 2 paused if their orders fall more than 10%.
 
 AI use: Claude (Anthropic, Claude Opus 5.5), Nov 15–16, 2026: deck layout suggestions; rendered the charts on slides 2, 4, 5 and 6 using data from my own analysis, the one-page brief image and the Transition Monitor sample layout on slide 3 from my Excel calculations; reviewed grammar, number accuracy and contrast. No AI-generated people, photos or data.
-
 Training completed: 11/15/2026
 
 **November 22, 2026· Brand Standard Application in Tableau**
@@ -45,23 +62,7 @@ Badge: https://www.credly.com/badges/ab157b6f-333e-44d4-8fd0-13115b91ad6b/public
 Anthropic. (2026). *Claude* (Opus 5.5) [Large language model]. https://claude.ai. Used Oct 31–Nov 2, 2026, to design brand logo, select fonts and color palette, review the page against the assignment rubric, check figures against my analysis table, suggest layout and font changes, and generate the Solution chart and brand mark images in Python. Prompts included: "Design logo for my Data Analytics Consulting brand, inspired by word "Evren" with in Turkish means cosmos. I want it to represent the motto "From chaos to order", "I would like to add a subtle image resembling my logo, but only the dots in the highlight colors forming the spiral, with a transparent background","I am concerned about the contrast when using the pale yellow. Can you create a chart with transparent background and black font?”,"suggest another title for the chart, just the text, indicating that is comparing the data from period 2022-2025 to the estimate according to the discount cap”
 All data and conclusions are my own; the AI did not access my data files.
 
-**MORE WORK**
-**Initial E-Commerce Profitability Analysis:** Develop a basic profitability set of dashboards and explain your design. Link to published Tableau workbook:
-https://public.tableau.com/views/FlexAssignment3_lizethsoto/ExplanatoryDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
-This assignment was challenging as the analysis required to consider several factors affecting the profitability of the selected product subcategory.
 
-**Account Profitability and Service Tiers Analysis:** Develop a chart to visualize effect of discount over gross margin, per account tier, in order to make decisions on account policies. Link to published Tableau workbook:
-https://public.tableau.com/views/AccountAnalysis_Soto_Lizeth/AppliedChart?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
-If I did this assignment again, I would define the data elements with a quantifiable effect on the account policies from the start (discount over gross margin): I lost time trying to find out if cost to serve had correlation with gross margin.
-
-**Card Portfolio Review – Contactless Readiness** | Which cards belong to the early replacement batch this quarter? (how many, what will it cost, evidence supporting the choice)
-https://public.tableau.com/views/CardPortfolio/ExploratoryDash?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
-If I were to redo this assignment, I would suggest alternatives according to budget ranges.
-
-**Card Growth Analysis – Wildcat Rewards Offer (Advancing in Excel & Tableau – Pt. 4):** 
-Which group of Bear Down Bank customers should receive the Wildcat Rewards pilot mailing, and how many qualify under Credit Risk's guardrails at the approved 670 FICO cutoff? 
-View the Tableau workbook ~ https://public.tableau.com/shared/83JKKRKG3?:display_count=n&:origin=viz_share_link
-If I were to redo this assignment, I’d ask Compliance early whether a generation-based pilot is allowed because Millennials kept the largest eligible pool at higher cutoffs (80 at 700, 49 at 720), but I ruled them out over fair-lending concerns about targeting by age.
 
 **TRAINING & CREDENTIALS **
 **PowerBI - DataCamp Training Certificate** | Introduction to Power BI | Completed on September 27, 2026:

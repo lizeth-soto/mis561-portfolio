@@ -2,6 +2,7 @@
 Data Visualization Course Portfolio.
 This will include all completed assignments in Excel, Tableau, PowerBI through DataCamp, Adobe Express, and various AI tools.
 
+**FEATURED WORK**
 **November 16, 2026 · Product Pitch with Generative AI in Adobe Express**
 Pitch to Marcus Reyes, VP of Sales at Southwest Office Solutions: approve Phase 1, moving 160 Inside Sales accounts under $3,000 to Self-Serve over four months.
 
@@ -44,6 +45,7 @@ Badge: https://www.credly.com/badges/ab157b6f-333e-44d4-8fd0-13115b91ad6b/public
 Anthropic. (2026). *Claude* (Opus 5.5) [Large language model]. https://claude.ai. Used Oct 31–Nov 2, 2026, to design brand logo, select fonts and color palette, review the page against the assignment rubric, check figures against my analysis table, suggest layout and font changes, and generate the Solution chart and brand mark images in Python. Prompts included: "Design logo for my Data Analytics Consulting brand, inspired by word "Evren" with in Turkish means cosmos. I want it to represent the motto "From chaos to order", "I would like to add a subtle image resembling my logo, but only the dots in the highlight colors forming the spiral, with a transparent background","I am concerned about the contrast when using the pale yellow. Can you create a chart with transparent background and black font?”,"suggest another title for the chart, just the text, indicating that is comparing the data from period 2022-2025 to the estimate according to the discount cap”
 All data and conclusions are my own; the AI did not access my data files.
 
+**MORE WORK**
 **Initial E-Commerce Profitability Analysis:** Develop a basic profitability set of dashboards and explain your design. Link to published Tableau workbook:
 https://public.tableau.com/views/FlexAssignment3_lizethsoto/ExplanatoryDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 This assignment was challenging as the analysis required to consider several factors affecting the profitability of the selected product subcategory.
@@ -61,6 +63,7 @@ Which group of Bear Down Bank customers should receive the Wildcat Rewards pilot
 View the Tableau workbook ~ https://public.tableau.com/shared/83JKKRKG3?:display_count=n&:origin=viz_share_link
 If I were to redo this assignment, I’d ask Compliance early whether a generation-based pilot is allowed because Millennials kept the largest eligible pool at higher cutoffs (80 at 700, 49 at 720), but I ruled them out over fair-lending concerns about targeting by age.
 
+**TRAINING & CREDENTIALS **
 **PowerBI - DataCamp Training Certificate** | Introduction to Power BI | Completed on September 27, 2026:
 https://public.tableau.com/views/PowerBITrainingCertifications_17905753997990/PowerBI-DataCampTrainingCertificate?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 Before loading the order data into Tableau in Flex Assignments 3 and 4, I cleaned it by hand in Excel: I used Text to Columns to split a field that held two values in the same cell, filled the blank cells in the Product field with "Unknown," and deleted the rows missing a matching Order ID so they would not distort the totals. Power BI's Power Query editor handles the same cleanup (Split Column, Replace Values, Filter Rows), but it automatically records each action as an "Applied Step" that I can review, reorder, or undo at any point. In Excel, those edits overwrote the original data, so if I made a mistake, I had to start over and repeat every step from memory. Next time, I would choose Power Query for this task because the cleaning becomes a documented, repeatable process that can be reapplied on new data with a single refresh, and anyone reviewing my work can see exactly what I changed.
@@ -80,5 +83,21 @@ In Flex 4, I estimated net contribution for one fixed set of caps. In Power BI, 
 I would divide the tools this way: Excel for quick, one-time exploration; Tableau for one-off explanatory charts needing custom design or public sharing; Power BI for scheduled-refresh reports that managers filter themselves.
 My gap is experience with live company data, since my Flex projects used static exports and I have never managed scheduled refreshes or data that changes after publishing. To close it, I would first learn the team’s source systems and data dictionary, then shadow a teammate through a scheduled refresh, and rebuild one existing team report in a test workspace before sharing anything with managers.
 I would welcome the chance to walk you through either rebuild.
+
+** HOW I USE AI**
+Anthropic. (2026). *Claude* (Opus 5.5 version) [Large language model].
+https://claude.ai
+
+I used Claude (Anthropic, 2026), a generative AI tool, as a support tool while
+building the projects in this portfolio. I used it to:
+
+- Explain concepts and functions in Excel, Tableau, and Power BI
+-Create mocks of charts and Tableau dashboards
+- Help debug formulas and calculated fields
+- Review my written explanations for clarity and grammar
+
+All analysis, design choices, and final work are my own. I checked every
+AI suggestion before using it.
+
 
 
